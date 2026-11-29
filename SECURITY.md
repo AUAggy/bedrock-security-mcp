@@ -1,5 +1,12 @@
 # Security Policy
 
+> **Historical snapshot (0.1.x).** Development moved to
+> [agent-sec-scanners](https://github.com/AUAggy/agent-sec-scanners). The current
+> security policy and IAM policy for `bedrock-security-mcp` are in the monorepo
+> ([SECURITY.md](https://github.com/AUAggy/agent-sec-scanners/blob/main/SECURITY.md),
+> [`packages/bedrock`](https://github.com/AUAggy/agent-sec-scanners/tree/main/packages/bedrock)).
+> The claims below describe the 0.1.x code in this repository only.
+
 ## What this tool does (and doesn't do)
 
 bedrock-security-mcp is a read-only MCP server. It audits AWS Bedrock posture (model-invocation logging, invocation-log KMS encryption, Guardrail quality, and IAM over-permissioning), scans CloudTrail and invocation logs for prompt-injection signals, and generates posture reports. It never mutates AWS resources. It never stores credentials. It never phones home.
